@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using this work."
+title: "Exact EFX for Additive Chores with Two Tri-Valued Agents and an Unrestricted Third Agent"
+authors:
+  - family-names: Xiao
+    given-names: Heming
+version: "1.0"
+date-released: 2026-12-15
+repository-code: "https://github.com/heming-xiao/exact-efx-two-trivalued-agents"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Xiao
+      given-names: Heming
+  title: "Exact EFX for Additive Chores with Two Tri-Valued Agents and an Unrestricted Third Agent"
+  year: 2026
+  notes: "Preprint, version 1.0"
+  url: "https://github.com/heming-xiao/exact-efx-two-trivalued-agents"
