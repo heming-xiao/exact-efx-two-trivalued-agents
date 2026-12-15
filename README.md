@@ -30,6 +30,6 @@ Heming Xiao directed the work of the AI agents and oversaw computational verific
 
 ## Citation and reuse
 
-Heming Xiao (2026). *Exact EFX for Additive Chores with Two Tri-Valued Agents and an Unrestricted Third Agent*. Preprint, version 1.0.
+Heming Xiao (2026). *Exact EFX for Additive Chores with Two Tri-Valued Agents and an Unrestricted Third Agent*. Preprint, version 1.0. [https://doi.org/10.5281/zenodo.25239391](https://doi.org/10.5281/zenodo.25239391)
 
 You may download and cite the work, make local copies and run or modify the code locally to check the results. Please cite the author and version when reporting results based on this release. Public redistribution or sharing adaptations requires separate permission from the relevant rights holder. Third-party licenses, previously granted permissions and uses permitted by law remain unaffected.
